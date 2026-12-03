@@ -29,6 +29,12 @@ Real usage grows while scrolling; ⌘R brings it back down.
 - **`WKContentRuleList`** blocks requests before they are made (no JavaScript ad blocker running on the page).
 - `mediaTypesRequiringUserActionForPlayback = .all` stops autoplay.
 
+## Download
+
+Prefer not to build it? Download `MiniX.zip` from the [latest release](https://github.com/GiuseppeSavoia/low-ram-x/releases/latest), unzip it and move `MiniX.app` to Applications.
+
+The app is not notarized by Apple, so the first time macOS blocks it: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. Building from source (below) avoids this.
+
 ## Install
 
 Requires macOS 13+ on Apple Silicon and the Xcode Command Line Tools (`xcode-select --install`).
